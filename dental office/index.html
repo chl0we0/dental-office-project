@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Office | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="tooth.jpeg" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="appointment.html">Book An Appointment</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+            </ul>
+        </nav>
+    </header>
+  <nav>
+    <div class="logo">
+        <a href="#home">Happy Teeth Dentistry</a>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="appointment.html">Book An Appointment</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+    </ul>
+</nav>
+    <section id="home">
+        <div class="hero-content">
+            <h1>Happy Teeth Dentistry</h1>
+            <p>Your Smile, Our Priority.</p>
+            <a href="doctors.html" class="cta-btn">Explore Our Services</a>
+        </div>
+    </section>
+    <h2>About Us</h2>
+    <div class="image-container">
+        <img src="images/dentistoffice.jpg" alt="centered image">
+    </div>
+    <div class="text-box">
+    <p>Welcome to Happy Teeth Dental, where your smile is our top priority! Our dental practice is committed to providing exceptional oral care in a warm and friendly environment.
+        Your Smile Is Our Success
+        At Happy Teeth Dental, we believe that a healthy smile leads to a happier life. Our team is dedicated to bringing out the best in your smile, ensuring that you leave our office feeling confident and satisfied with your dental care.
+        We look forward to welcoming you to our dental family. Contact us today to schedule an appointment and take the first step towards achieving your happiest, healthiest smile!</p>
+    </div>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>For appointments and inquiries, please call: <strong>(555) 867-5309</strong></p>
+        <p>Address: 1234 Main Street, San Jose, California</p>
+        <form action="contact_form_handler.php" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2023 Happy Teeth Dental. All rights reserved.</p>
+    </footer>
+</body>
+</html>
